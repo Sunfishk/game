@@ -1,0 +1,17 @@
+CỜ TƯ LỆNH - GÓI CÀI ĐẶT TRÊN ĐIỆN THOẠI
+
+Thư mục web/ là toàn bộ ứng dụng (chơi ngoại tuyến, đã có biểu tượng và manifest).
+
+CÁCH 1 - Cài như app (PWA), nhanh nhất
+1. Đưa thư mục web/ lên một nơi host tĩnh miễn phí (Netlify Drop: kéo thả thư mục web/ vào netlify.com/drop; hoặc GitHub Pages).
+2. Mở đường link bằng Chrome trên Android, chọn menu ⋮ > "Cài đặt ứng dụng" (hoặc "Thêm vào màn hình chính").
+3. Lần mở đầu cần mạng, sau đó chơi hoàn toàn ngoại tuyến.
+Lưu ý: không mở trực tiếp file trong máy, PWA chỉ cài được qua đường link https.
+
+CÁCH 2 - Tạo file APK (cài thẳng, không cần host)
+1. Tạo một kho GitHub mới, tải toàn bộ nội dung thư mục này lên (giữ nguyên thư mục .github).
+2. Vào tab Actions > "Build APK" > Run workflow. Khoảng 5 phút sau tải file app-debug.apk ở mục Artifacts.
+3. Chép APK vào điện thoại, mở lên và cho phép "cài từ nguồn không xác định".
+Hoặc tự build trên máy tính có Android Studio: npm install, npx cap add android, npx cap sync android, mở thư mục android/ bằng Android Studio và bấm Build APK.
+
+Tên người chơi và ván đang chơi lưu ngay trên máy (localStorage), không có mật khẩu và không đồng bộ giữa các máy.
